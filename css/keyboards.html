@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Keyboards</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome (for icons) -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">SING'S</div>
+
+  <!-- Cart icon with count -->
+  <div class="cart-icon" onclick="openCartPage()">
+    <i class="fa-solid fa-bag-shopping"></i>
+    <span id="cart-count">0</span>
+  </div>
+</header>
+
+<section class="products-page">
+  <h2>Portable Keyboards</h2>
+
+  <div class="product-grid">
+
+    <!-- PRODUCT 1 -->
+    <div class="product-card">
+      <span class="tag">New</span>
+      <img src="images/psr-e483.png" alt="PSR E483">
+      <h4>Yamaha PSR-E483 Portable Keyboard</h4>
+      <div class="stars">★★★★★</div>
+      <p>Color: <span class="color-dot black"></span></p>
+      <p class="price">MRP ₹ 24,490</p>
+
+      <button class="cart-btn"
+        onclick="addToCartAndGoCart('Yamaha PSR-E483 Portable Keyboard', 24490)">
+        🛒
+      </button>
+    </div>
+
+    <!-- PRODUCT 2 -->
+    <div class="product-card">
+      <span class="tag">New</span>
+      <img src="images/psr-i510.png" alt="PSR I510">
+      <h4>Yamaha PSR-I510 Portable Keyboard</h4>
+      <div class="stars">★★★★★</div>
+      <p>Color: <span class="color-dot gray"></span></p>
+      <p class="price">MRP ₹ 27,990</p>
+
+      <button class="cart-btn"
+        onclick="addToCartAndGoCart('Yamaha PSR-I510 Portable Keyboard', 27990)">
+        🛒
+      </button>
+    </div>
+
+    <!-- PRODUCT 3 -->
+    <div class="product-card">
+      <span class="tag">New</span>
+      <img src="images/psr-e583.png" alt="PSR E583">
+      <h4>Yamaha PSR-E583 Portable Keyboard</h4>
+      <div class="stars">★★★★★</div>
+      <p>Color: <span class="color-dot black"></span></p>
+      <p class="price">MRP ₹ 31,490</p>
+
+      <button class="cart-btn"
+  onclick="addToCartAndGoCart(
+    'Yamaha PSR-E483 Portable Keyboard',
+    24490
+  )">
+  🛒
+</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- LOAD JS (VERY IMPORTANT) -->
+<script src="js/script.js"></script>
+
+</body>
+</html>

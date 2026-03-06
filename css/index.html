@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SING'S</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head> 
+<body>
+
+<header class="header">
+  <div class="logo">SING'S</div>
+
+  <nav class="nav">
+    <a href="#">Home</a>
+
+    <div class="dropdown">
+      <button class="dropbtn">Musical Instruments ▾</button>
+      <div class="dropdown-content">
+        <div>
+          <h4>Keyboards</h4>
+          <p>Portable</p>
+          <p>Workstations</p>
+        </div>
+        <div>
+          <h4>Guitars</h4>
+          <p>Acoustic</p>
+          <p>Electric</p>
+        </div>
+        <div>
+          <h4>Drums</h4>
+          <p>Electronic</p>
+          <p>Accessories</p>
+        </div>
+        <div>
+          <h4>Synths</h4>
+          <p>MODX</p>
+          <p>Montage</p>
+        </div>
+      </div>
+    </div>
+
+    <a href="#">Offers</a>
+    <a href="#">Blog</a>
+  </nav>
+
+  <div class="header-icons">
+    <i class="fa-solid fa-magnifying-glass" id="searchBtn"></i>
+    <i class="fa-regular fa-user"></i>
+    <i class="fa-regular fa-heart"></i>
+    <div class="cart-icon" onclick="openCartPage()">
+  <i class="fa-solid fa-bag-shopping"></i>
+  <span id="cart-count">0</span>
+</div>
+  </div>
+</header>
+
+<!-- SEARCH -->
+<div class="search-overlay" id="searchOverlay">
+  <span class="close-search" id="closeSearch">&times;</span>
+  <input type="text" placeholder="Search products...">
+</div>
+
+<!-- SLIDER -->
+<div class="slider">
+  <div class="slides active"><img src="images/banner1.png"></div>
+  <div class="slides"><img src="images/banner2.png"></div>
+  <div class="slides"><img src="images/banner3.png"></div>
+  <div class="slides"><img src="images/banner4.png"></div>
+</div>
+
+<!-- FAVORITES -->
+<section class="favorites-section">
+  <h2>SHOP THE FAVORITES!</h2>
+
+  <div class="favorites-wrapper">
+    <div class="fav-card" onclick="openCategory('acoustic')">
+      <img src="images/acoustic.png">
+      <div class="fav-title">ACOUSTIC GUITARS</div>
+    </div>
+
+    <div class="fav-card" onclick="openCategory('keyboard')">
+      <img src="images/keyboard.png">
+      <div class="fav-title">KEYBOARDS</div>
+    </div>
+
+    <div class="fav-card" onclick="openCategory('piano')">
+      <img src="images/piano.png">
+      <div class="fav-title">CLP GRAND PIANOS</div>
+    </div>
+
+    <div class="fav-card" onclick="openCategory('violin')">
+      <img src="images/violin.png">
+      <div class="fav-title">VIOLINS</div>
+    </div>
+
+    <div class="fav-card" onclick="openCategorZy('soundbar')">
+      <img src="images/soundbar.png">
+      <div class="fav-title">SOUND BARS</div>
+    </div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
